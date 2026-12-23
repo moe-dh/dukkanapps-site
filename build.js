@@ -331,4 +331,5 @@ fs.writeFileSync(path.join(OUT, 'CNAME'), 'dukkanapps.com\n');
 fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
 copyDir(path.join(__dirname, 'assets'), path.join(OUT, 'assets'));
 copyDir(path.join(__dirname, 'img'), path.join(OUT, 'img'));
+copyDir(path.join(__dirname, 'pages'), OUT); // standalone pages, e.g. /zahi/
 console.log('Built dist/index.html (' + html.length + ' bytes), WhatsApp ' + WA);
